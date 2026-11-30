@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MCP → VoiceOS compiler · live cards</title>
+<title>Terminal X26 · MCP → VoiceOS compiler · Daniel Zeyuli</title>
 <style>
 body{margin:0;background:#0b0b0f;color:#e8e8ee;font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 header{text-align:center;padding:36px 20px 8px}h1{margin:0 0 8px;font-size:30px}header p{margin:0;color:#9a9aa6}
@@ -7,9 +7,18 @@ main{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;padding:28px 20
 section{width:388px}h2{font-size:17px;margin:0 0 4px}.ask{color:#9a9aa6;font-size:13px;margin:0 0 12px;min-height:34px}
 iframe{width:388px;border:0;border-radius:26px;background:#000;display:block}
 footer{text-align:center;color:#6c6c78;font-size:12px;padding:0 20px 36px}
+.top{display:flex;justify-content:space-between;max-width:1220px;margin:0 auto;padding:18px 20px 0;font-size:13px}.top a{color:#9a9aa6;text-decoration:none}.top a:hover{color:#fff}
+.eb{color:#9a9aa6;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+.vid{max-width:960px;margin:22px auto 0;padding:0 20px}.vid video{width:100%;border-radius:18px;display:block;background:#000}
+.about{max-width:720px;margin:26px auto 0;padding:0 20px;color:#c4c4cc;line-height:1.6}.about b{color:#fff}
+h3{text-align:center;font-size:20px;margin:44px 0 4px}.sub{text-align:center;color:#9a9aa6;margin:0}
 </style>
-<header><h1>One compiler. Every app looks like itself.</h1>
-<p>Each card was generated automatically from a public MCP server, styled with the app's own brand. Tap a row to open it, then go back.</p></header>
+<div class="top"><a href="../">← Daniel Zeyuli</a><a href="https://github.com/RhythmicDigital/terminal-x26" target="_blank" rel="noopener">Source on GitHub →</a></div>
+<header><p class="eb">Terminal X26 hackathon · Nov 2026 · team project</p><h1>One compiler. Every app looks like itself.</h1>
+<p>Point it at any app's MCP server. VoiceOS answers with cards in the app's own style, not a wall of text.</p></header>
+<div class="vid"><video src="demo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
+<div class="about"><p>Voice assistants answer app questions with plain text, and to see anything else you have to ask again. Our compiler reads an app's MCP server and its website once, then generates result cards for VoiceOS: it samples real results to learn their shape, picks a layout per tool, and takes the colour and logo from the app's own site. <b>Cards are interactive:</b> tap a job to open it, swipe through its photos, go back, all without another voice turn.</p></div>
+<h3>Try the cards</h3><p class="sub">Real results from three public MCP servers. Tap a row to open it, then go back.</p>
 <main>
 <section><h2>Kiwi.com</h2><p class="ask">“Find me a flight from Toronto to New York on Dec 15”</p><iframe id="f0" sandbox="allow-scripts" style="height:287px"></iframe></section>
 <section><h2>Cloudflare Docs</h2><p class="ask">“Search Cloudflare docs for Workers KV”</p><iframe id="f1" sandbox="allow-scripts" style="height:287px"></iframe></section>
